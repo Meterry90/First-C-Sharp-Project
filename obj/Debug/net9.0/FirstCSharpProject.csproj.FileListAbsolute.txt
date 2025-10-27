@@ -1,0 +1,14 @@
+C:\Users\meter\project\C#projects\FirstCSharpProject\bin\Debug\net9.0\FirstCSharpProject.exe
+C:\Users\meter\project\C#projects\FirstCSharpProject\bin\Debug\net9.0\FirstCSharpProject.deps.json
+C:\Users\meter\project\C#projects\FirstCSharpProject\bin\Debug\net9.0\FirstCSharpProject.runtimeconfig.json
+C:\Users\meter\project\C#projects\FirstCSharpProject\bin\Debug\net9.0\FirstCSharpProject.dll
+C:\Users\meter\project\C#projects\FirstCSharpProject\bin\Debug\net9.0\FirstCSharpProject.pdb
+C:\Users\meter\project\C#projects\FirstCSharpProject\obj\Debug\net9.0\FirstCSharpProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\meter\project\C#projects\FirstCSharpProject\obj\Debug\net9.0\FirstCSharpProject.AssemblyInfoInputs.cache
+C:\Users\meter\project\C#projects\FirstCSharpProject\obj\Debug\net9.0\FirstCSharpProject.AssemblyInfo.cs
+C:\Users\meter\project\C#projects\FirstCSharpProject\obj\Debug\net9.0\FirstCSharpProject.csproj.CoreCompileInputs.cache
+C:\Users\meter\project\C#projects\FirstCSharpProject\obj\Debug\net9.0\FirstCSharpProject.dll
+C:\Users\meter\project\C#projects\FirstCSharpProject\obj\Debug\net9.0\refint\FirstCSharpProject.dll
+C:\Users\meter\project\C#projects\FirstCSharpProject\obj\Debug\net9.0\FirstCSharpProject.pdb
+C:\Users\meter\project\C#projects\FirstCSharpProject\obj\Debug\net9.0\FirstCSharpProject.genruntimeconfig.cache
+C:\Users\meter\project\C#projects\FirstCSharpProject\obj\Debug\net9.0\ref\FirstCSharpProject.dll
